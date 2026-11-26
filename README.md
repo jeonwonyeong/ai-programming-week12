@@ -12,7 +12,7 @@
 2. python load_scores.py scores.csv
 
 ## 어떻게 테스트하나?
-이 폴더에서 `pytest -v`를 실행한다. (결과: 9 passed)
+이 폴더에서 `pytest test_load_scores.py -v `를 실행한다. (결과: 9 passed)
 
 ## 파일 구성
 - load_scores.py : CSV를 읽는 함수
